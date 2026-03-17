@@ -1,0 +1,8 @@
+2026-03-16 19:35:15,219 - INFO - ===== Analytics Engine Started =====
+2026-03-16 19:35:15,241 - INFO - Customers loaded: 15 records
+2026-03-16 19:35:15,247 - INFO - Orders loaded: 30 records
+2026-03-16 19:35:15,266 - WARNING - 1 invalid order dates ignored
+2026-03-16 19:35:15,266 - WARNING - 1 negative orders ignored
+2026-03-16 19:35:15,311 - INFO - Customer loyalty report generated
+2026-03-16 19:35:15,315 - INFO - Analytics summary generated
+2026-03-16 19:35:15,315 - INFO - ===== Analytics Engine Completed =====
